@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Login Page</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <h1>Login</h1>
+
+    <input
+    type="text"
+    id="username"
+    placeholder="Enter Username">
+
+    <br><br>
+
+    <input
+    type="password"
+    id="password"
+    placeholder="Enter Password">
+
+    <br><br>
+
+    <button onclick="loginUser()">
+        Login
+    </button>
+    <br><br>
+
+    <button onclick="signupUser()">
+           Create Account
+    </button>
+
+</div>
+
+<script type="module" src="firebase.js"></script>
+
+</body>
+
+</html>
